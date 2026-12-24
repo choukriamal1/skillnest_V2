@@ -1,0 +1,1 @@
+--force pour executer sql meme si les erreur ; 
