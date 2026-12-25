@@ -22,4 +22,4 @@ services:
       - ./sql/seed.sql:/docker-entrypoint-initdb.d/seed.sql
 
 volumes:
-  skillnest_v2
+  skillnest_v2_data
