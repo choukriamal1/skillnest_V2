@@ -4,30 +4,6 @@
 
 ---
 
-# 📑 SOMMAIRE
-
-1. [Présentation du projet](#1--présentation-du-projet)
-2. [Technologies utilisées](#2--technologies-utilisées)
-3. [Conception : UML et ERD](#3--conception-uml-et-erd)
-4. [Docker et Docker Compose](#4--docker-et-docker-compose)
-5. [MySQL et conception des tables](#5--mysql-et-conception-des-tables)
-6. [Les contraintes SQL](#6--les-contraintes-sql)
-7. [Manipulation des données CRUD](#7--manipulation-des-données-crud)
-8. [Les requêtes SQL multi-tables](#8--les-requêtes-sql-multi-tables)
-9. [Agrégation et statistiques SQL](#9--agrégation-et-statistiques-sql)
-10. [Normalisation des données](#10--normalisation-des-données)
-11. [Les bases de PHP](#11--les-bases-de-php)
-12. [Connexion à MySQL avec PDO](#12--connexion-à-mysql-avec-pdo)
-13. [Afficher les cours avec PHP](#13--afficher-les-cours-avec-php)
-14. [GET et filtrage des formations](#14--get-et-filtrage-des-formations)
-15. [POST et création d'un compte](#15--post-et-création-dun-compte)
-16. [Sécurité en PHP](#16--sécurité-en-php)
-17. [Gestion des erreurs](#17--gestion-des-erreurs)
-18. [Git et GitHub](#18--git-et-github)
-19. [Commandes à mémoriser](#19--commandes-à-mémoriser)
-20. [Quiz et auto-évaluation](#20--quiz-et-auto-évaluation)
-
----
 
 # 1. 🎯 Présentation du projet
 
@@ -45,17 +21,6 @@ SkillNest est une plateforme de formation en ligne qui permet aux visiteurs de d
 - Consulter les leçons.
 - Suivre sa progression.
 - Permettre à l'administrateur de gérer les cours.
-
-## 1.2 Évolution entre V1 et V2
-
-| SkillNest V1            | SkillNest V2              |
-| ----------------------- | ------------------------- |
-| Gestion des catégories  | Gestion des utilisateurs  |
-| Gestion des cours       | Gestion des leçons        |
-| Catalogue de formations | Gestion des inscriptions  |
-| Requêtes SQL simples    | Requêtes SQL multi-tables |
-| Base de données MySQL   | PHP avec PDO              |
-| —                       | Docker Compose            |
 
 ## 1.3 Objectif pédagogique
 
@@ -1356,49 +1321,6 @@ Correct :
 
 ---
 
-# 18. 🌿 Git et GitHub
-
-Git permet de suivre les modifications du code.
-
-GitHub permet d'héberger le dépôt et de collaborer.
-
-## Les commandes essentielles
-
-```bash
-# Vérifier l'état
-git status
-
-# Ajouter les fichiers
-git add .
-
-# Créer un commit
-git commit -m "feat: add registration form"
-
-# Envoyer les modifications
-git push origin main
-
-# Récupérer les modifications
-git pull origin main
-
-# Consulter les commits
-git log --oneline
-
-# Voir les branches
-git branch
-```
-
-### Les notions
-
-- Repository : dépôt du projet.
-- Commit : sauvegarde d'un ensemble de modifications.
-- Branch : branche de développement.
-- Push : envoyer les commits vers le dépôt distant.
-- Pull : récupérer les modifications et les intégrer.
-- Clone : copier un dépôt distant en local.
-- Merge : fusionner des branches.
-
----
-
 # 19. ⌨️ Commandes à mémoriser
 
 ## Docker
@@ -1474,26 +1396,6 @@ L'objectif est de vérifier que je comprends le code et pas seulement de le reco
 - Pourquoi ne pas faire confiance uniquement à `required` ?
 - Pourquoi une erreur 1062 apparaît-elle ?
 - Explique tout le fonctionnement de register.php.
-
----
-
-# 21. 🎓 Objectif final : maîtriser SkillNest
-
-Je considère que je maîtrise une notion lorsque je suis capable de :
-
-- [ ] Expliquer la notion avec mes propres mots.
-- [ ] Expliquer chaque ligne de syntaxe.
-- [ ] Écrire un exemple sans copier.
-- [ ] Reconnaître les erreurs.
-- [ ] Corriger le code.
-- [ ] Appliquer la notion dans une autre situation.
-- [ ] Expliquer mon choix à l'oral.
-
-## Mon engagement d'apprentissage
-
-> Je ne veux pas seulement terminer SkillNest V2. Je veux comprendre chaque étape, savoir pourquoi j'utilise chaque instruction et être capable de reconstruire les fonctionnalités sans suivre un tutoriel.
-
-**Du terminal au navigateur : comprendre avant de copier, pratiquer avant de mémoriser, maîtriser avant de passer à la suite.**
 
 ---
 
