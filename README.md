@@ -2244,10 +2244,3 @@ J'ai rencontré des difficultés avec les chemins d'inclusion PHP et l'organisat
 
 J'ai appris à relier plusieurs technologies dans un même projet : Docker pour l'environnement, MySQL pour les données, SQL pour les manipulations et PHP avec PDO pour développer les fonctionnalités côté serveur. J'ai surtout appris à comprendre le fonctionnement complet d'une application, de la base de données jusqu'à l'affichage dans le navigateur.
 
----
-
-# ✅ Mon objectif de maîtrise
-
-Je dois être capable de répondre aux questions sans lire les réponses, puis de reproduire les exemples sans copier.
-
-**Une notion est maîtrisée lorsque je sais l'expliquer, l'écrire, l'utiliser et corriger une erreur liée à cette notion.**
